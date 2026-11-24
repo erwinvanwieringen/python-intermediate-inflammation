@@ -10,10 +10,18 @@ and each column represents a single day across all patients.
 import numpy as np
 
 
-def load_csv(filename):
+def load_csv(filename: str) -> np.ndarray:
     """Load a Numpy array from a CSV
-
-    :param filename: Filename of CSV to load
+    
+    Parameters:
+    -----------
+    filename: str
+        path to the csv file
+        
+    Returns
+    -------
+    np.ndarray
+        2D array of inflammation data
     """
     return np.loadtxt(fname=filename, delimiter=',')
 
